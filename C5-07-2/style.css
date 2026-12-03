@@ -1,0 +1,49 @@
+@charset "utf-8";
+* {
+  box-sizing: border-box;
+}
+
+/* 画像共通（※DEMOによっては一部変更の必要アリ） */
+img {
+  display: block;
+  max-width: 400px;
+}
+
+
+.loading-animation{
+    animation: fadein 1.5s ease forwards;
+}
+
+@keyframes fadein{
+    0%{
+        scale: 0.95;
+        translate: 0 24px;
+        filter: blur(5px);
+        opacity: 0;
+    }
+    100%{
+        scale: 1;
+        translate: 0 0;
+        filter: blur(0);
+        opacity: 1;
+    }
+}
+
+
+body{
+    padding: 1rem;
+}
+p{
+    max-width: 600px;
+}
+
+body {
+    margin: 0;
+    padding: 1.5rem;
+    font-family: sans-serif;
+    background: #fff7f3;
+    color: #493740;
+}
+h1 { color: #795064; }
+
+#main { background: #fff; border-radius: 20px; padding: 24px; max-width: 760px; box-shadow: 0 6px 20px #49374018; }

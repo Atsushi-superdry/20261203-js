@@ -1,0 +1,66 @@
+@charset "utf-8";
+
+* {
+    box-sizing: border-box;
+}
+
+/* 画像共通（※DEMOによっては一部変更の必要アリ） */
+img {
+    display: block;
+    max-width: 400px;
+}
+
+
+.video-container {
+    position: relative;
+}
+
+.video-heading {
+    position: absolute;
+    z-index: 1;
+    background-color: #000;
+    display: inline-block;
+    padding: 1rem;
+    color: #fff;
+}
+
+.video-bg {
+    width: 100%;
+    height: auto;
+    margin-bottom: 2rem;
+}
+
+
+.hover-container {
+    position: relative;
+}
+
+.hover-img,
+.hover-gif {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 600px;
+    height: auto;
+    display: block;
+}
+
+
+.hover-gif {
+    display: none;
+}
+
+body {
+    margin: 0;
+    padding: 1.5rem;
+    font-family: sans-serif;
+    background: #fff7f3;
+    color: #493740;
+}
+h1 { color: #795064; }
+
+.video-container { border-radius: 20px; overflow: hidden; }
+.video-bg { display: block; margin: 0; }
+.video-heading { background: #493740cc; border-radius: 12px; margin: 16px; }
+.hover-container { width: min(100%, 600px); aspect-ratio: 16 / 9; overflow: hidden; border-radius: 20px; box-shadow: 0 6px 18px #49374033; }
+.hover-img, .hover-gif { width: 100%; max-width: none; height: 100%; object-fit: cover; }
